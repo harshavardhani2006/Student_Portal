@@ -1,0 +1,5 @@
+package MITS.Student_Portal_Backend;
+
+public interface student_repo {
+
+}

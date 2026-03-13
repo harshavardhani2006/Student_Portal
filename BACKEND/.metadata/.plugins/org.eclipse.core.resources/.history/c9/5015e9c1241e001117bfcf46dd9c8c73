@@ -1,0 +1,15 @@
+package MITS.Student_Portal_Backend;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class Student_Service {
+	private final student_repo sr;
+	public Student_Service(student_repo rep)
+	{
+		this.sr=rep;
+	}
+	public Student register(Student stu) {
+		return sr.save(stu);
+	}
+}
